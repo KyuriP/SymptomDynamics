@@ -9,3 +9,7 @@
 /presentation
 /helius_data_confidential
 code/data_network.R
+.DS_Store
+/.Rproj.user/265F7E01/pcs
+/.Rproj.user
+*.pper
